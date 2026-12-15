@@ -87,6 +87,7 @@
 	"timeseries": {
 		"func": 1,
 		"econ": 1,
+		"defaultView": "func",
 		"years": "",
 		"kgrOnly": 1,
 		"aht": 0,

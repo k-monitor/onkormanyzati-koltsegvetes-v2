@@ -60,7 +60,27 @@ const hasEconData = computed(() => {
 	);
 });
 
-const activeView = ref<'func' | 'econ'>(hasFuncData.value ? 'func' : 'econ');
+/**
+ * `timeseries.defaultView` picks the tab the section opens on: `econ` for the
+ * economic view, anything else (or an empty cell, as in config files written
+ * before the option existed) for the functional one. If the picked view has no
+ * data or is turned off, the section opens on the other one.
+ */
+function configuredView(): 'func' | 'econ' {
+	const value = (CONFIG.timeseries as Record<string, unknown> | undefined)?.defaultView;
+	return String(value ?? '')
+		.trim()
+		.toLowerCase() === 'econ'
+		? 'econ'
+		: 'func';
+}
+
+const preferredView = configuredView();
+const preferredAvailable =
+	preferredView === 'econ' ? hasEconData.value : hasFuncData.value;
+const activeView = ref<'func' | 'econ'>(
+	preferredAvailable ? preferredView : preferredView === 'econ' ? 'func' : 'econ',
+);
 </script>
 
 <template>

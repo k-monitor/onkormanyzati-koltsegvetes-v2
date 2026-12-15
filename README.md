@@ -399,6 +399,8 @@ Az idősor a költségvetés tételeinek évek közti alakulását hivatott ábr
 
 Személyre szabás a `config.xlsx` fájl `config` lapján lehetséges.
 
+A `timeseries.defaultView` beállítás adja meg, melyik nézet jelenjen meg először: `func` esetén a funkcionális, `econ` esetén a közgazdasági nézet. Üresen hagyva a funkcionális nézet az alapértelmezett. Ha a választott nézethez nincs adat, vagy a `timeseries.func` / `timeseries.econ` beállítással ki van kapcsolva, a másik nézet jelenik meg.
+
 Az inflációszűrőhez szükséges értékek az `inflations.[év]` kezdetű sorokban adhatók meg. A funkció támogatja szöveget is tartalmazó évek ábrázolását, viszont ezekben az esetekben az ábrázolandó évek abc-rendjének és időbeli sorrendjének egyeznie kell. Kihagyott évek esetében a grafikonon a köztes infláció egyesítve lesz alkalmazva, ehhez viszont szükséges, hogy a köztes évek inflációs értékei is ki legyenek töltve.
 
 Hasonlóan, a GDP arányú megjelenítés opciójához a `gdps.[év]` sorokat kell kitölteni az évek GDP adataival Forintban. Azoknál az éveknél, ahol nem elérhető GDP adat, az adott év nem jelenik meg a diagram GDP nézetén.

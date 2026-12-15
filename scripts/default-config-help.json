@@ -61,6 +61,7 @@
 	"map.title": "Térkép szakasz címsora.",
 	"timeseries.func": "Idősor funkcionális oldal megjelenítése? (1 = Igen, 0 = Nem)",
 	"timeseries.econ": "Idősor közgazdasági oldal megjelenítése? (1 = Igen, 0 = Nem)",
+	"timeseries.defaultView": "Az idősor alapértelmezett nézete. (func = Funkcionális nézet, econ = Közgazdasági nézet) Ha a választott nézethez nincs adat, vagy ki van kapcsolva, a másik nézet jelenik meg.",
 	"timeseries.years": "Idősor szűrése a megadott évekre. (pl.: “2020,2021,2022”)",
 	"timeseries.kgrOnly": "Közgazdasági idősor korlátozása a kgr lapon megadott rovatkódokra. (1 = Igen, 0 = Nem)",
 	"timeseries.aht": "A budget.xlsx \"AHT\" oszlopának beolvasása és használata a tételek évek közti azonosítására a közgazdasági idősorban. Csak akkor kapcsold be, ha a munkalapokon van AHT oszlop. (1 = Igen, 0 = Nem)",
